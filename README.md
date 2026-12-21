@@ -127,3 +127,5 @@ ActiveLife is a comprehensive gym and fitness management application that provid
 ## Contributing
 1. When adding new backend endpoints, always ensure that they are properly grouped into `blueprints` (in `backend/routes`) and registered in `app.py`.
 2. For frontend changes, add any new member-only or private routes using the `<ProtectedRoute>` component wrap inside `frontend/src/App.js`.
+
+Hello 21-12-26
